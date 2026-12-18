@@ -1,0 +1,37 @@
+{
+  "name": "@alcoven/init",
+  "version": "0.1.0",
+  "description": "Scaffold a plain-file shared project memory folder for Claude Code, Codex, and Cursor, with one-command upgrade to Alcoven Cloud.",
+  "license": "MIT",
+  "author": "Deep Node Studios Yazılım ve Teknoloji Limited Şirketi <info@alcoven.co>",
+  "homepage": "https://alcoven.co/connect",
+  "type": "module",
+  "bin": {
+    "alcoven-init": "./bin/alcoven-init.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "codex",
+    "cursor",
+    "agents-md",
+    "claude-md",
+    "ai-memory",
+    "project-memory"
+  ]
+}
